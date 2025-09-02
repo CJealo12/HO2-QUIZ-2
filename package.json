@@ -1,0 +1,15 @@
+{
+  "name": "ho-quiz-2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Dimarucut, Cyriz Jealo B.",
+  "license": "ISC",
+  "description": "Quiz #2",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
